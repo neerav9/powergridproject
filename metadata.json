@@ -1,0 +1,5 @@
+{
+  "name": "UPGEWS - Urban Power Grid Early-Warning System",
+  "description": "A decision-intelligence system that predicts urban power grid failure probability 24–120 hours in advance using Gemini 2.5 Flash. Features live simulation and historical replay modes.",
+  "requestFramePermissions": []
+}
